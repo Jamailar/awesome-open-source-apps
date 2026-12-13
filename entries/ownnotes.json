@@ -1,0 +1,23 @@
+{
+  "name": "OwnNotes",
+  "url": "https://ownnotes.nks-hub.cz/",
+  "repository": "https://github.com/nks-hub/ownnotes",
+  "description": "Client for Nextcloud Notes that lets you read and edit notes offline and syncs them with your own server.",
+  "kind": "software",
+  "section": "notes-writing",
+  "tags": [
+    "notes",
+    "nextcloud",
+    "offline",
+    "sync",
+    "cross-platform"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "android",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

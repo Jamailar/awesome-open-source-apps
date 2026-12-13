@@ -1,0 +1,21 @@
+{
+  "name": "Cryptomator",
+  "url": "https://cryptomator.org/",
+  "repository": "https://github.com/cryptomator/cryptomator",
+  "description": "Encrypts files on your device before they are uploaded to Dropbox, Google Drive, OneDrive or another cloud storage.",
+  "kind": "software",
+  "section": "files-sync",
+  "tags": [
+    "encryption",
+    "cloud-storage",
+    "cross-platform"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ]
+}

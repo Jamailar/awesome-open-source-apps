@@ -1,0 +1,19 @@
+{
+  "name": "OpenTTD",
+  "url": "https://www.openttd.org/",
+  "repository": "https://github.com/OpenTTD/OpenTTD",
+  "description": "Transport simulation game based on Transport Tycoon Deluxe in which you build rail, road, air and sea networks.",
+  "kind": "software",
+  "section": "games",
+  "tags": [
+    "game",
+    "simulation",
+    "multiplayer"
+  ],
+  "license": "GPL-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

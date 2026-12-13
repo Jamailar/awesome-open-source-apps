@@ -1,0 +1,22 @@
+{
+  "name": "Signal",
+  "url": "https://signal.org/",
+  "repository": "https://github.com/signalapp/Signal-Android",
+  "description": "Messenger with end-to-end encrypted chats, voice calls and video calls for phones and desktop computers.",
+  "kind": "software",
+  "section": "communication",
+  "tags": [
+    "messaging",
+    "encryption",
+    "video-calls",
+    "cross-platform"
+  ],
+  "license": "AGPL-3.0",
+  "platforms": [
+    "android",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

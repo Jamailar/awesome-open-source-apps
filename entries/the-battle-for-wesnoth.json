@@ -1,0 +1,19 @@
+{
+  "name": "The Battle for Wesnoth",
+  "url": "https://www.wesnoth.org/",
+  "repository": "https://github.com/wesnoth/wesnoth",
+  "description": "Turn-based fantasy strategy game with single-player campaigns, online multiplayer and a built-in map editor.",
+  "kind": "software",
+  "section": "games",
+  "tags": [
+    "game",
+    "strategy",
+    "multiplayer"
+  ],
+  "license": "GPL-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

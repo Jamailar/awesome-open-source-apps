@@ -1,0 +1,23 @@
+{
+  "name": "VLC media player",
+  "url": "https://www.videolan.org/vlc/",
+  "repository": "https://github.com/videolan/vlc",
+  "description": "Media player that plays most audio and video files, discs and network streams without extra codec packs.",
+  "kind": "software",
+  "section": "media",
+  "tags": [
+    "media-player",
+    "video",
+    "audio",
+    "streaming",
+    "cross-platform"
+  ],
+  "license": "GPL-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ]
+}

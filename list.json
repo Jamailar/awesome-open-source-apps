@@ -1,0 +1,60 @@
+{
+  "title": "Awesome Open Source Apps",
+  "tagline": "Open-source apps for everyday use on macOS, Windows, Linux, Android and iOS.",
+  "scope": "Belongs here: applications that an end user installs on a desktop or a phone, with a public source repository, an open-source licence and a commit in the last 18 months. Does not belong here: libraries, frameworks and SDKs, command-line-only tools, server software that needs its own hosting, and apps whose source is closed or only source-available.",
+  "requiresOpenSource": true,
+  "catalogCategory": "cat_productivity",
+  "sections": [
+    {
+      "id": "notes-writing",
+      "title": "Notes and writing",
+      "description": "Note-taking apps, outliners and text editors."
+    },
+    {
+      "id": "tasks-planning",
+      "title": "Tasks and planning",
+      "description": "To-do lists, time tracking and planners."
+    },
+    {
+      "id": "communication",
+      "title": "Communication",
+      "description": "Messengers and clients for chat and calls.",
+      "catalogCategory": "cat_communication"
+    },
+    {
+      "id": "media",
+      "title": "Media",
+      "description": "Players, recorders and converters for audio and video.",
+      "catalogCategory": "cat_media"
+    },
+    {
+      "id": "files-sync",
+      "title": "Files and sync",
+      "description": "Tools that keep files in sync and encrypt them."
+    },
+    {
+      "id": "network-remote",
+      "title": "Networking and remote access",
+      "description": "Remote desktop and file transfer between devices on a network.",
+      "catalogCategory": "cat_networking"
+    },
+    {
+      "id": "system-tools",
+      "title": "System tools",
+      "description": "Utilities, screenshots and system monitors.",
+      "catalogCategory": "cat_system_tools"
+    },
+    {
+      "id": "games",
+      "title": "Games",
+      "description": "Games with open source code that run on current systems.",
+      "catalogCategory": "cat_games"
+    },
+    {
+      "id": "family-leisure",
+      "title": "Family and leisure",
+      "description": "Family history, hobbies and learning at home.",
+      "catalogCategory": "cat_family"
+    }
+  ]
+}

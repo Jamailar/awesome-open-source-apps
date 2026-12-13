@@ -1,0 +1,19 @@
+{
+  "name": "HandBrake",
+  "url": "https://handbrake.fr/",
+  "repository": "https://github.com/HandBrake/HandBrake",
+  "description": "Converts video files and discs to MP4, MKV or WebM using presets for common devices.",
+  "kind": "software",
+  "section": "media",
+  "tags": [
+    "video",
+    "video-conversion",
+    "cross-platform"
+  ],
+  "license": "GPL-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

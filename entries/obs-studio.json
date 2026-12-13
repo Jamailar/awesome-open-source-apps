@@ -1,0 +1,20 @@
+{
+  "name": "OBS Studio",
+  "url": "https://obsproject.com/",
+  "repository": "https://github.com/obsproject/obs-studio",
+  "description": "Records the screen and streams live video, mixing scenes from windows, cameras, images and audio sources.",
+  "kind": "software",
+  "section": "media",
+  "tags": [
+    "screen-recording",
+    "streaming",
+    "video",
+    "cross-platform"
+  ],
+  "license": "GPL-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

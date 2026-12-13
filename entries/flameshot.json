@@ -1,0 +1,19 @@
+{
+  "name": "Flameshot",
+  "url": "https://flameshot.org/",
+  "repository": "https://github.com/flameshot-org/flameshot",
+  "description": "Screenshot tool that lets you draw arrows, blur areas and add text to a capture before saving or copying it.",
+  "kind": "software",
+  "section": "system-tools",
+  "tags": [
+    "screenshot",
+    "system-utility",
+    "cross-platform"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

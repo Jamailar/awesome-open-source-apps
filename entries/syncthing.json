@@ -1,0 +1,20 @@
+{
+  "name": "Syncthing",
+  "url": "https://syncthing.net/",
+  "repository": "https://github.com/syncthing/syncthing",
+  "description": "Keeps folders in sync between your own devices over an encrypted peer-to-peer connection, with no cloud storage in between.",
+  "kind": "software",
+  "section": "files-sync",
+  "tags": [
+    "sync",
+    "peer-to-peer",
+    "encryption",
+    "cross-platform"
+  ],
+  "license": "MPL-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

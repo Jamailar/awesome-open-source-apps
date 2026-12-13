@@ -1,0 +1,18 @@
+{
+  "name": "Stellarium",
+  "url": "https://stellarium.org/",
+  "repository": "https://github.com/Stellarium/stellarium",
+  "description": "Planetarium that renders the night sky for any place and time with stars, constellations, planets and deep-sky objects.",
+  "kind": "software",
+  "section": "family-leisure",
+  "tags": [
+    "astronomy",
+    "education"
+  ],
+  "license": "GPL-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

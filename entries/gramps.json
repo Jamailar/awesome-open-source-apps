@@ -1,0 +1,17 @@
+{
+  "name": "Gramps",
+  "url": "https://gramps-project.org/",
+  "repository": "https://github.com/gramps-project/gramps",
+  "description": "Genealogy program for recording people, families, events and sources and for producing family tree charts and reports.",
+  "kind": "software",
+  "section": "family-leisure",
+  "tags": [
+    "genealogy"
+  ],
+  "license": "GPL-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

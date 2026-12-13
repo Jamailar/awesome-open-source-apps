@@ -1,0 +1,20 @@
+{
+  "name": "RustDesk",
+  "url": "https://rustdesk.com/",
+  "repository": "https://github.com/rustdesk/rustdesk",
+  "description": "Remote desktop app for controlling another computer or phone, with the option to run your own relay server.",
+  "kind": "software",
+  "section": "network-remote",
+  "tags": [
+    "remote-desktop",
+    "cross-platform"
+  ],
+  "license": "AGPL-3.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ]
+}

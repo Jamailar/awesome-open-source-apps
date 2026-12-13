@@ -1,0 +1,22 @@
+{
+  "name": "OwnTalk",
+  "url": "https://nks-hub.cz/reference/repo-nks-nextcloud-talk",
+  "repository": "https://github.com/nks-hub/nks-nextcloud-talk",
+  "description": "Chat and video-calling client for Nextcloud Talk on phones and desktops, built with Flutter and WebRTC.",
+  "kind": "software",
+  "section": "communication",
+  "tags": [
+    "messaging",
+    "video-calls",
+    "nextcloud",
+    "cross-platform"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "android",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

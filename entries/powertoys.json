@@ -1,0 +1,18 @@
+{
+  "name": "Microsoft PowerToys",
+  "url": "https://learn.microsoft.com/windows/powertoys/",
+  "repository": "https://github.com/microsoft/PowerToys",
+  "description": "Set of Windows utilities that includes a window tiling tool, a keyboard remapper, a bulk file renamer, a colour picker and a launcher.",
+  "kind": "software",
+  "section": "system-tools",
+  "tags": [
+    "system-utility",
+    "window-management",
+    "keyboard",
+    "windows"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows"
+  ]
+}

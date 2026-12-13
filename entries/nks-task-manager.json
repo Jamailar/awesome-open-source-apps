@@ -1,0 +1,17 @@
+{
+  "name": "NKS Task Manager",
+  "url": "https://nks-hub.cz/reference/repo-nks-taskmgr",
+  "repository": "https://github.com/nks-hub/nks-taskmgr",
+  "description": "Process and system monitor for Windows 10 and 11 with a WinUI 3 interface and a C++ core.",
+  "kind": "software",
+  "section": "system-tools",
+  "tags": [
+    "system-monitor",
+    "system-utility",
+    "windows"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows"
+  ]
+}

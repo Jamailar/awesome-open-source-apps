@@ -1,0 +1,21 @@
+{
+  "name": "LocalSend",
+  "url": "https://localsend.org/",
+  "repository": "https://github.com/localsend/localsend",
+  "description": "Sends files and text between nearby devices over the local network without an internet connection or an account.",
+  "kind": "software",
+  "section": "network-remote",
+  "tags": [
+    "file-transfer",
+    "peer-to-peer",
+    "cross-platform"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ]
+}

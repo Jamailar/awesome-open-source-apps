@@ -1,0 +1,24 @@
+{
+  "name": "Joplin",
+  "url": "https://joplinapp.org/",
+  "repository": "https://github.com/laurent22/joplin",
+  "description": "Note-taking and to-do app that stores notes as Markdown, encrypts them end to end and syncs through Nextcloud, Dropbox, OneDrive or WebDAV.",
+  "kind": "software",
+  "section": "notes-writing",
+  "tags": [
+    "notes",
+    "markdown",
+    "sync",
+    "encryption",
+    "cross-platform"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "cli"
+  ]
+}

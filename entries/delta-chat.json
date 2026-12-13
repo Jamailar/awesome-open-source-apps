@@ -1,0 +1,22 @@
+{
+  "name": "Delta Chat",
+  "url": "https://delta.chat/",
+  "repository": "https://github.com/deltachat/deltachat-desktop",
+  "description": "Messenger that carries end-to-end encrypted chats over ordinary email servers, so it needs no phone number.",
+  "kind": "software",
+  "section": "communication",
+  "tags": [
+    "messaging",
+    "email",
+    "encryption",
+    "cross-platform"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ]
+}
