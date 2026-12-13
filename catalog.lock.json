@@ -1,1 +1,102 @@
-{}
+{
+  "cryptomator": {
+    "id": 71,
+    "url": "https://katalog.nks-hub.cz/en/entries/cryptomator"
+  },
+  "delta-chat": {
+    "id": 72,
+    "url": "https://katalog.nks-hub.cz/en/entries/delta-chat"
+  },
+  "flameshot": {
+    "id": 73,
+    "url": "https://katalog.nks-hub.cz/en/entries/flameshot"
+  },
+  "gramps": {
+    "id": 74,
+    "url": "https://katalog.nks-hub.cz/en/entries/gramps"
+  },
+  "handbrake": {
+    "id": 75,
+    "url": "https://katalog.nks-hub.cz/en/entries/handbrake"
+  },
+  "joplin": {
+    "id": 76,
+    "url": "https://katalog.nks-hub.cz/en/entries/joplin"
+  },
+  "localsend": {
+    "id": 77,
+    "url": "https://katalog.nks-hub.cz/en/entries/localsend"
+  },
+  "logseq": {
+    "id": 78,
+    "url": "https://katalog.nks-hub.cz/en/entries/logseq"
+  },
+  "macpad": {
+    "id": 13,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/macpad"
+  },
+  "newpipe": {
+    "id": 79,
+    "url": "https://katalog.nks-hub.cz/en/entries/newpipe"
+  },
+  "nks-task-manager": {
+    "id": 10,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/nks-task-manager"
+  },
+  "obs-studio": {
+    "id": 80,
+    "url": "https://katalog.nks-hub.cz/en/entries/obs-studio"
+  },
+  "openttd": {
+    "id": 81,
+    "url": "https://katalog.nks-hub.cz/en/entries/openttd"
+  },
+  "ownnotes": {
+    "id": 12,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/ownnotes"
+  },
+  "owntalk": {
+    "id": 11,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/owntalk"
+  },
+  "powertoys": {
+    "id": 82,
+    "url": "https://katalog.nks-hub.cz/en/entries/microsoft-powertoys"
+  },
+  "rustdesk": {
+    "id": 83,
+    "url": "https://katalog.nks-hub.cz/en/entries/rustdesk"
+  },
+  "signal": {
+    "id": 84,
+    "url": "https://katalog.nks-hub.cz/en/entries/signal"
+  },
+  "stellarium": {
+    "id": 85,
+    "url": "https://katalog.nks-hub.cz/en/entries/stellarium"
+  },
+  "super-productivity": {
+    "id": 86,
+    "url": "https://katalog.nks-hub.cz/en/entries/super-productivity"
+  },
+  "syncthing": {
+    "id": 87,
+    "url": "https://katalog.nks-hub.cz/en/entries/syncthing"
+  },
+  "tasks-org": {
+    "id": 88,
+    "url": "https://katalog.nks-hub.cz/en/entries/tasks-org"
+  },
+  "textida": {
+    "id": 9,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/textida"
+  },
+  "the-battle-for-wesnoth": {
+    "id": 89,
+    "url": "https://katalog.nks-hub.cz/en/entries/the-battle-for-wesnoth"
+  },
+  "vlc": {
+    "id": 90,
+    "url": "https://katalog.nks-hub.cz/en/entries/vlc-media-player"
+  }
+}
