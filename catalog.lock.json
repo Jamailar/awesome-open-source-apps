@@ -33,15 +33,19 @@
   },
   "macpad": {
     "id": 13,
-    "url": "https://katalog.nks-hub.cz/cs/polozky/macpad"
+    "url": "https://katalog.nks-hub.cz/en/entries/macpad"
   },
   "newpipe": {
     "id": 79,
     "url": "https://katalog.nks-hub.cz/en/entries/newpipe"
   },
+  "nks-audiolink": {
+    "id": 197,
+    "url": "https://katalog.nks-hub.cz/en/entries/nks-audiolink"
+  },
   "nks-task-manager": {
     "id": 10,
-    "url": "https://katalog.nks-hub.cz/cs/polozky/nks-task-manager"
+    "url": "https://katalog.nks-hub.cz/en/entries/nks-task-manager"
   },
   "obs-studio": {
     "id": 80,
@@ -53,11 +57,11 @@
   },
   "ownnotes": {
     "id": 12,
-    "url": "https://katalog.nks-hub.cz/cs/polozky/ownnotes"
+    "url": "https://katalog.nks-hub.cz/en/entries/ownnotes"
   },
   "owntalk": {
     "id": 11,
-    "url": "https://katalog.nks-hub.cz/cs/polozky/owntalk"
+    "url": "https://katalog.nks-hub.cz/en/entries/owntalk"
   },
   "powertoys": {
     "id": 82,
@@ -89,7 +93,7 @@
   },
   "textida": {
     "id": 9,
-    "url": "https://katalog.nks-hub.cz/cs/polozky/textida"
+    "url": "https://katalog.nks-hub.cz/en/entries/textida"
   },
   "the-battle-for-wesnoth": {
     "id": 89,

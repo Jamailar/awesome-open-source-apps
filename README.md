@@ -2,7 +2,7 @@
 
 > Open-source apps for everyday use on macOS, Windows, Linux, Android and iOS.
 
-![Entries](https://img.shields.io/badge/entries-25-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-26-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Belongs here: applications that an end user installs on a desktop or a phone, with a public source repository, an open-source licence and a commit in the last 18 months. Does not belong here: libraries, frameworks and SDKs, command-line-only tools, server software that needs its own hosting, and apps whose source is closed or only source-available.
 
@@ -26,9 +26,9 @@ Note-taking apps, outliners and text editors.
 
 - [Joplin](https://katalog.nks-hub.cz/en/entries/joplin) - Note-taking and to-do app that stores notes as Markdown, encrypts them end to end and syncs through Nextcloud, Dropbox, OneDrive or WebDAV. · [web](https://joplinapp.org/) · [repo](https://github.com/laurent22/joplin) ![stars](https://img.shields.io/github/stars/laurent22/joplin?style=flat)
 - [Logseq](https://katalog.nks-hub.cz/en/entries/logseq) - Outliner for daily journals and linked notes that builds a graph of pages and keeps the data on your own device. · [web](https://logseq.com/) · [repo](https://github.com/logseq/logseq) ![stars](https://img.shields.io/github/stars/logseq/logseq?style=flat)
-- [MacPad](https://katalog.nks-hub.cz/cs/polozky/macpad) - Native tabbed text editor for macOS with draft recovery, pinned notes and controls modelled on Windows 11 Notepad. · [web](https://nks-hub.cz/reference/repo-nks-macpad) · [repo](https://github.com/nks-hub/nks-macpad) ![stars](https://img.shields.io/github/stars/nks-hub/nks-macpad?style=flat)
-- [OwnNotes](https://katalog.nks-hub.cz/cs/polozky/ownnotes) - Client for Nextcloud Notes that lets you read and edit notes offline and syncs them with your own server. · [web](https://ownnotes.nks-hub.cz/) · [repo](https://github.com/nks-hub/ownnotes) ![stars](https://img.shields.io/github/stars/nks-hub/ownnotes?style=flat)
-- [Textida](https://katalog.nks-hub.cz/cs/polozky/textida) - Text editor for developers that opens large log files, source code and structured data, built with C# on .NET and Avalonia. · [web](https://textida.nks-hub.cz/) · [repo](https://github.com/nks-hub/textida) ![stars](https://img.shields.io/github/stars/nks-hub/textida?style=flat)
+- [MacPad](https://katalog.nks-hub.cz/en/entries/macpad) - Native tabbed text editor for macOS with draft recovery, pinned notes and controls modelled on Windows 11 Notepad. · [web](https://nks-hub.cz/reference/repo-nks-macpad) · [repo](https://github.com/nks-hub/nks-macpad) ![stars](https://img.shields.io/github/stars/nks-hub/nks-macpad?style=flat)
+- [OwnNotes](https://katalog.nks-hub.cz/en/entries/ownnotes) - Client for Nextcloud Notes that lets you read and edit notes offline and syncs them with your own server. · [web](https://ownnotes.nks-hub.cz/) · [repo](https://github.com/nks-hub/ownnotes) ![stars](https://img.shields.io/github/stars/nks-hub/ownnotes?style=flat)
+- [Textida](https://katalog.nks-hub.cz/en/entries/textida) - Text editor for developers that opens large log files, source code and structured data, built with C# on .NET and Avalonia. · [web](https://textida.nks-hub.cz/) · [repo](https://github.com/nks-hub/textida) ![stars](https://img.shields.io/github/stars/nks-hub/textida?style=flat)
 
 ## Tasks and planning
 
@@ -42,7 +42,7 @@ To-do lists, time tracking and planners.
 Messengers and clients for chat and calls.
 
 - [Delta Chat](https://katalog.nks-hub.cz/en/entries/delta-chat) - Messenger that carries end-to-end encrypted chats over ordinary email servers, so it needs no phone number. · [web](https://delta.chat/) · [repo](https://github.com/deltachat/deltachat-desktop) ![stars](https://img.shields.io/github/stars/deltachat/deltachat-desktop?style=flat)
-- [OwnTalk](https://katalog.nks-hub.cz/cs/polozky/owntalk) - Chat and video-calling client for Nextcloud Talk on phones and desktops, built with Flutter and WebRTC. · [web](https://nks-hub.cz/reference/repo-nks-nextcloud-talk) · [repo](https://github.com/nks-hub/nks-nextcloud-talk) ![stars](https://img.shields.io/github/stars/nks-hub/nks-nextcloud-talk?style=flat)
+- [OwnTalk](https://katalog.nks-hub.cz/en/entries/owntalk) - Chat and video-calling client for Nextcloud Talk on phones and desktops, built with Flutter and WebRTC. · [web](https://nks-hub.cz/reference/repo-nks-nextcloud-talk) · [repo](https://github.com/nks-hub/nks-nextcloud-talk) ![stars](https://img.shields.io/github/stars/nks-hub/nks-nextcloud-talk?style=flat)
 - [Signal](https://katalog.nks-hub.cz/en/entries/signal) - Messenger with end-to-end encrypted chats, voice calls and video calls for phones and desktop computers. · [web](https://signal.org/) · [repo](https://github.com/signalapp/Signal-Android) ![stars](https://img.shields.io/github/stars/signalapp/Signal-Android?style=flat)
 
 ## Media
@@ -66,6 +66,7 @@ Tools that keep files in sync and encrypt them.
 Remote desktop and file transfer between devices on a network.
 
 - [LocalSend](https://katalog.nks-hub.cz/en/entries/localsend) - Sends files and text between nearby devices over the local network without an internet connection or an account. · [web](https://localsend.org/) · [repo](https://github.com/localsend/localsend) ![stars](https://img.shields.io/github/stars/localsend/localsend?style=flat)
+- [NKS AudioLink](https://katalog.nks-hub.cz/en/entries/nks-audiolink) - Streams audio from a Windows PC to the sound card of a Linux machine over a local network, with a desktop app and a command line. · [web](https://nks-hub.cz/reference/repo-nks-audiolink) · [repo](https://github.com/nks-hub/nks-audiolink) ![stars](https://img.shields.io/github/stars/nks-hub/nks-audiolink?style=flat)
 - [RustDesk](https://katalog.nks-hub.cz/en/entries/rustdesk) - Remote desktop app for controlling another computer or phone, with the option to run your own relay server. · [web](https://rustdesk.com/) · [repo](https://github.com/rustdesk/rustdesk) ![stars](https://img.shields.io/github/stars/rustdesk/rustdesk?style=flat)
 
 ## System tools
@@ -74,7 +75,7 @@ Utilities, screenshots and system monitors.
 
 - [Flameshot](https://katalog.nks-hub.cz/en/entries/flameshot) - Screenshot tool that lets you draw arrows, blur areas and add text to a capture before saving or copying it. · [web](https://flameshot.org/) · [repo](https://github.com/flameshot-org/flameshot) ![stars](https://img.shields.io/github/stars/flameshot-org/flameshot?style=flat)
 - [Microsoft PowerToys](https://katalog.nks-hub.cz/en/entries/microsoft-powertoys) - Set of Windows utilities that includes a window tiling tool, a keyboard remapper, a bulk file renamer, a colour picker and a launcher. · [web](https://learn.microsoft.com/windows/powertoys/) · [repo](https://github.com/microsoft/PowerToys) ![stars](https://img.shields.io/github/stars/microsoft/PowerToys?style=flat)
-- [NKS Task Manager](https://katalog.nks-hub.cz/cs/polozky/nks-task-manager) - Process and system monitor for Windows 10 and 11 with a WinUI 3 interface and a C++ core. · [web](https://nks-hub.cz/reference/repo-nks-taskmgr) · [repo](https://github.com/nks-hub/nks-taskmgr) ![stars](https://img.shields.io/github/stars/nks-hub/nks-taskmgr?style=flat)
+- [NKS Task Manager](https://katalog.nks-hub.cz/en/entries/nks-task-manager) - Process and system monitor for Windows 10 and 11 with a WinUI 3 interface and a C++ core. · [web](https://nks-hub.cz/reference/repo-nks-taskmgr) · [repo](https://github.com/nks-hub/nks-taskmgr) ![stars](https://img.shields.io/github/stars/nks-hub/nks-taskmgr?style=flat)
 
 ## Games
 
