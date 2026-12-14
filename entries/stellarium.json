@@ -5,6 +5,9 @@
   "description": "Planetarium that renders the night sky for any place and time with stars, constellations, planets and deep-sky objects.",
   "kind": "software",
   "section": "family-leisure",
+  "alsoIn": [
+    "cat_technology"
+  ],
   "tags": [
     "astronomy",
     "science"
