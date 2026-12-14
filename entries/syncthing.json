@@ -8,8 +8,7 @@
   "tags": [
     "sync",
     "peer-to-peer",
-    "encryption",
-    "cross-platform"
+    "encryption"
   ],
   "license": "MPL-2.0",
   "platforms": [

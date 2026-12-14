@@ -10,7 +10,7 @@
     "markdown",
     "sync",
     "encryption",
-    "cross-platform"
+    "nextcloud"
   ],
   "license": "AGPL-3.0-or-later",
   "platforms": [

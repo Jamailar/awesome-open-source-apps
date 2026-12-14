@@ -8,7 +8,8 @@
     {
       "id": "notes-writing",
       "title": "Notes and writing",
-      "description": "Note-taking apps, outliners and text editors."
+      "description": "Note-taking apps, outliners and text editors.",
+      "catalogCategory": "cat_productivity_notes"
     },
     {
       "id": "tasks-planning",
@@ -25,12 +26,13 @@
       "id": "media",
       "title": "Media",
       "description": "Players, recorders and converters for audio and video.",
-      "catalogCategory": "cat_media"
+      "catalogCategory": "cat_media_video"
     },
     {
       "id": "files-sync",
       "title": "Files and sync",
-      "description": "Tools that keep files in sync and encrypt them."
+      "description": "Tools that keep files in sync and encrypt them.",
+      "catalogCategory": "cat_system_tools_files"
     },
     {
       "id": "network-remote",

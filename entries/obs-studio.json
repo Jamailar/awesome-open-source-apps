@@ -6,10 +6,9 @@
   "kind": "software",
   "section": "media",
   "tags": [
-    "screen-recording",
     "streaming",
-    "video",
-    "cross-platform"
+    "screen-capture",
+    "video"
   ],
   "license": "GPL-2.0",
   "platforms": [

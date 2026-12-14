@@ -7,9 +7,8 @@
   "section": "communication",
   "tags": [
     "messaging",
-    "encryption",
     "video-calls",
-    "cross-platform"
+    "encryption"
   ],
   "license": "AGPL-3.0",
   "platforms": [

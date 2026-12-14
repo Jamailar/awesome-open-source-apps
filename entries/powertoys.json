@@ -6,10 +6,11 @@
   "kind": "software",
   "section": "system-tools",
   "tags": [
-    "system-utility",
-    "window-management",
+    "window-tiling",
     "keyboard",
-    "windows"
+    "launcher",
+    "clipboard",
+    "files"
   ],
   "license": "MIT",
   "platforms": [

@@ -9,7 +9,7 @@
     "task-management",
     "caldav",
     "sync",
-    "android"
+    "nextcloud"
   ],
   "license": "GPL-3.0",
   "platforms": [

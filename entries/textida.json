@@ -7,7 +7,11 @@
   "section": "notes-writing",
   "tags": [
     "text-editor",
-    "cross-platform"
+    "logging",
+    "json",
+    "markdown",
+    "mcp",
+    "czech"
   ],
   "license": "MIT",
   "platforms": [

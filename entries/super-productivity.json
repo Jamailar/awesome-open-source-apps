@@ -8,7 +8,9 @@
   "tags": [
     "task-management",
     "time-tracking",
-    "cross-platform"
+    "issue-tracking",
+    "calendar",
+    "caldav"
   ],
   "license": "MIT",
   "platforms": [

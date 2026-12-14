@@ -9,8 +9,7 @@
     "media-player",
     "video",
     "audio",
-    "streaming",
-    "cross-platform"
+    "streaming"
   ],
   "license": "GPL-2.0",
   "platforms": [

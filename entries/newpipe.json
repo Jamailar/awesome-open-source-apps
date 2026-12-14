@@ -6,10 +6,10 @@
   "kind": "software",
   "section": "media",
   "tags": [
-    "media-player",
     "video",
-    "streaming",
-    "android"
+    "audio",
+    "media-player",
+    "streaming"
   ],
   "license": "GPL-3.0",
   "platforms": [

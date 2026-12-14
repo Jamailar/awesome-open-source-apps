@@ -6,9 +6,8 @@
   "kind": "software",
   "section": "system-tools",
   "tags": [
-    "screenshot",
-    "system-utility",
-    "cross-platform"
+    "screen-capture",
+    "images"
   ],
   "license": "GPL-3.0",
   "platforms": [
