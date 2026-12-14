@@ -5,6 +5,9 @@
   "description": "Sends files and text between nearby devices over the local network without an internet connection or an account.",
   "kind": "software",
   "section": "network-remote",
+  "alsoIn": [
+    "cat_system_tools_files"
+  ],
   "tags": [
     "file-transfer",
     "peer-to-peer",
