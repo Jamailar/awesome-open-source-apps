@@ -102,5 +102,9 @@
   "vlc": {
     "id": 90,
     "url": "https://katalog.nks-hub.cz/en/entries/vlc-media-player"
+  },
+  "yoio": {
+    "id": 205,
+    "url": "https://katalog.nks-hub.cz/en/entries/yoio"
   }
 }
