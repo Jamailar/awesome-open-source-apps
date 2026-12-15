@@ -1,0 +1,18 @@
+{
+  "name": "yoio",
+  "url": "https://yoio.is-a.software/",
+  "repository": "https://github.com/bitchballout/yoio-bot",
+  "description": "Brazilian rule-based chatbot for Android that converses, researches topics and learns words without AI.",
+  "kind": "software",
+  "section": "communication",
+  "tags": [
+    "chat",
+    "android",
+    "java",
+    "messaging"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "android"
+  ]
+}
