@@ -42,7 +42,7 @@ Messengers and clients for chat and calls.
 - [Delta Chat](https://katalog.nks-hub.cz/en/entries/delta-chat) - Messenger that carries end-to-end encrypted chats over ordinary email servers, so it needs no phone number. · [web](https://delta.chat/) · [repo](https://github.com/deltachat/deltachat-desktop) ![stars](https://img.shields.io/github/stars/deltachat/deltachat-desktop?style=flat)
 - [OwnTalk](https://katalog.nks-hub.cz/en/entries/owntalk) - Chat and video-calling client for Nextcloud Talk on phones and desktops, built with Flutter and WebRTC. · [web](https://nks-hub.cz/reference/repo-nks-nextcloud-talk) · [repo](https://github.com/nks-hub/nks-nextcloud-talk) ![stars](https://img.shields.io/github/stars/nks-hub/nks-nextcloud-talk?style=flat)
 - [Signal](https://katalog.nks-hub.cz/en/entries/signal) - Messenger with end-to-end encrypted chats, voice calls and video calls for phones and desktop computers. · [web](https://signal.org/) · [repo](https://github.com/signalapp/Signal-Android) ![stars](https://img.shields.io/github/stars/signalapp/Signal-Android?style=flat)
-- [yoio](https://katalog.nks-hub.cz/en/entries/yoio) - Brazilian rule-based chatbot for Android that converses, researches topics and learns words without AI. · [web](https://yoio.is-a.software/) · [repo](https://github.com/bitchballout/yoio-bot) ![stars](https://img.shields.io/github/stars/bitchballout/yoio-bot?style=flat)
+- [yoio](https://katalog.nks-hub.cz/en/entries/yoio) - Brazilian rule-based chatbot for Android that converses, researches topics and learns words without AI. · [web](https://yoio.is-a.bot/) · [repo](https://github.com/bitchballout/yoio-bot) ![stars](https://img.shields.io/github/stars/bitchballout/yoio-bot?style=flat)
 
 ## Media
 
