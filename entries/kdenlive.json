@@ -1,0 +1,19 @@
+{
+  "name": "Kdenlive",
+  "url": "https://kdenlive.org/",
+  "repository": "https://github.com/KDE/kdenlive",
+  "description": "Non-linear video editor with proxy clips, nested sequences, keyframed audio and video effects, color scopes and subtitles with automatic transcription.",
+  "kind": "software",
+  "section": "media",
+  "tags": [
+    "video",
+    "video-editing",
+    "audio"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}
