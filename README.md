@@ -2,7 +2,7 @@
 
 > Open-source apps for everyday use on macOS, Windows, Linux, Android and iOS.
 
-![Entries](https://img.shields.io/badge/entries-29-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-30-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Belongs here: applications that an end user installs on a desktop or a phone, with a public source repository, an open-source licence and a commit in the last 18 months. Does not belong here: libraries, frameworks and SDKs, command-line-only tools, server software that needs its own hosting, and apps whose source is closed or only source-available.
 
@@ -49,6 +49,7 @@ Messengers and clients for chat and calls.
 Players, recorders and converters for audio and video.
 
 - [HandBrake](https://katalog.nks-hub.cz/en/entries/handbrake) - Converts video files and discs to MP4, MKV or WebM using presets for common devices. · [web](https://handbrake.fr/) · [repo](https://github.com/HandBrake/HandBrake) ![stars](https://img.shields.io/github/stars/HandBrake/HandBrake?style=flat)
+- [Kdenlive](https://katalog.nks-hub.cz/en/entries/kdenlive) - Non-linear video editor with proxy clips, nested sequences, keyframed audio and video effects, color scopes and subtitles with automatic transcription. · [web](https://kdenlive.org/) · [repo](https://github.com/KDE/kdenlive) ![stars](https://img.shields.io/github/stars/KDE/kdenlive?style=flat)
 - [NewPipe](https://katalog.nks-hub.cz/en/entries/newpipe) - Android client for YouTube, PeerTube, SoundCloud and Bandcamp that needs no account and keeps playing in the background. · [web](https://newpipe.net/) · [repo](https://github.com/TeamNewPipe/NewPipe) ![stars](https://img.shields.io/github/stars/TeamNewPipe/NewPipe?style=flat)
 - [OBS Studio](https://katalog.nks-hub.cz/en/entries/obs-studio) - Records the screen and streams live video, mixing scenes from windows, cameras, images and audio sources. · [web](https://obsproject.com/) · [repo](https://github.com/obsproject/obs-studio) ![stars](https://img.shields.io/github/stars/obsproject/obs-studio?style=flat)
 - [VLC media player](https://katalog.nks-hub.cz/en/entries/vlc-media-player) - Media player that plays most audio and video files, discs and network streams without extra codec packs. · [web](https://www.videolan.org/vlc/) · [repo](https://github.com/videolan/vlc) ![stars](https://img.shields.io/github/stars/videolan/vlc?style=flat)
