@@ -63,6 +63,10 @@
     "id": 11,
     "url": "https://katalog.nks-hub.cz/en/entries/owntalk"
   },
+  "playdeck": {
+    "id": 210,
+    "url": "https://katalog.nks-hub.cz/en/entries/playdeck"
+  },
   "powertoys": {
     "id": 82,
     "url": "https://katalog.nks-hub.cz/en/entries/microsoft-powertoys"
@@ -70,6 +74,10 @@
   "rustdesk": {
     "id": 83,
     "url": "https://katalog.nks-hub.cz/en/entries/rustdesk"
+  },
+  "sarahs-toolkit": {
+    "id": 211,
+    "url": "https://katalog.nks-hub.cz/en/entries/sarah-s-toolkit"
   },
   "signal": {
     "id": 84,
