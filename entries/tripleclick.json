@@ -1,0 +1,16 @@
+{
+  "name": "TripleClick",
+  "url": "https://github.com/wilu222/tripleclick",
+  "repository": "https://github.com/wilu222/tripleclick",
+  "description": "Menu bar app for macOS that turns a three-finger trackpad click into a middle click, with an optional middle-drag.",
+  "kind": "software",
+  "section": "system-tools",
+  "tags": [
+    "mouse",
+    "menu-bar"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "macos"
+  ]
+}
