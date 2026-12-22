@@ -1,6 +1,6 @@
 {
   "cryptomator": {
-    "stars": 16743,
+    "stars": 16749,
     "archived": false
   },
   "delta-chat": {
@@ -8,7 +8,7 @@
     "archived": false
   },
   "flameshot": {
-    "stars": 31962,
+    "stars": 31989,
     "archived": false
   },
   "gramps": {
@@ -16,23 +16,23 @@
     "archived": false
   },
   "handbrake": {
-    "stars": 25466,
+    "stars": 25486,
     "archived": false
   },
   "joplin": {
-    "stars": 57741,
+    "stars": 57776,
     "archived": false
   },
   "kdenlive": {
-    "stars": 6359,
+    "stars": 6371,
     "archived": false
   },
   "localsend": {
-    "stars": 105287,
+    "stars": 105525,
     "archived": false
   },
   "logseq": {
-    "stars": 45964,
+    "stars": 46008,
     "archived": false
   },
   "macpad": {
@@ -40,7 +40,7 @@
     "archived": false
   },
   "newpipe": {
-    "stars": 41542,
+    "stars": 41552,
     "archived": false
   },
   "nks-audiolink": {
@@ -52,11 +52,11 @@
     "archived": false
   },
   "obs-studio": {
-    "stars": 81371,
+    "stars": 81443,
     "archived": false
   },
   "openttd": {
-    "stars": 8615,
+    "stars": 8618,
     "archived": false
   },
   "ownnotes": {
@@ -64,7 +64,7 @@
     "archived": false
   },
   "owntalk": {
-    "stars": 2,
+    "stars": 3,
     "archived": false
   },
   "playdeck": {
@@ -72,11 +72,11 @@
     "archived": false
   },
   "powertoys": {
-    "stars": 142641,
+    "stars": 142714,
     "archived": false
   },
   "rustdesk": {
-    "stars": 136696,
+    "stars": 136888,
     "archived": false
   },
   "sarahs-toolkit": {
@@ -84,23 +84,23 @@
     "archived": false
   },
   "signal": {
-    "stars": 29838,
+    "stars": 29843,
     "archived": false
   },
   "stellarium": {
-    "stars": 10265,
+    "stars": 10266,
     "archived": false
   },
   "super-productivity": {
-    "stars": 24821,
+    "stars": 24848,
     "archived": false
   },
   "syncthing": {
-    "stars": 91939,
+    "stars": 91995,
     "archived": false
   },
   "tasks-org": {
-    "stars": 5896,
+    "stars": 5900,
     "archived": false
   },
   "textida": {
@@ -108,15 +108,19 @@
     "archived": false
   },
   "the-battle-for-wesnoth": {
-    "stars": 7041,
+    "stars": 7046,
+    "archived": false
+  },
+  "tripleclick": {
+    "stars": 9,
     "archived": false
   },
   "vlc": {
-    "stars": 20890,
+    "stars": 20904,
     "archived": false
   },
   "yoio": {
-    "stars": 1,
+    "stars": 2,
     "archived": false
   }
 }
